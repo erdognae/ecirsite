@@ -1,0 +1,35 @@
+site_name: ecir
+
+theme:
+  name: material
+  language: tr
+  palette:
+    scheme: slate
+    primary: black
+    accent: indigo
+  features:
+    - navigation.top
+    - navigation.tracking
+    - toc.integrate
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Ana Sayfa: index.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+
+extra_css:
+  - stylesheets/extra.css
