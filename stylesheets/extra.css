@@ -1,0 +1,69 @@
+/* Başlık renkleri - her seviye farklı renk */
+
+h1, .md-typeset h1 {
+  color: #ef5350 !important; /* kırmızı */
+  font-weight: 700;
+}
+
+h2, .md-typeset h2 {
+  color: #ff9800 !important; /* turuncu */
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255, 152, 0, 0.25);
+  padding-bottom: 0.3em;
+}
+
+h3, .md-typeset h3 {
+  color: #fdd835 !important; /* sarı */
+  font-weight: 600;
+}
+
+h4, .md-typeset h4 {
+  color: #ab47bc !important; /* mor */
+  font-weight: 600;
+}
+
+h5, .md-typeset h5 {
+  color: #66bb6a !important; /* yeşil */
+  font-weight: 600;
+}
+
+h6, .md-typeset h6 {
+  color: #42a5f5 !important; /* mavi */
+  font-weight: 600;
+}
+
+/* Sol menüdeki aktif/seçili öğe rengi */
+.md-nav__link--active {
+  color: #ef5350 !important;
+}
+
+/* ============================= */
+/* Metin vurgu stilleri           */
+/* ============================= */
+
+/* ==vurgu== -> sarımsı highlight (arka plan) */
+.md-typeset mark {
+  background-color: rgba(253, 216, 53, 0.35);
+  color: inherit;
+  padding: 0.05em 0.2em;
+  border-radius: 3px;
+}
+
+/* *tek yıldız* -> pastel turuncu (italik) */
+.md-typeset em {
+  color: #ffb74d;
+  font-style: italic;
+}
+
+/* **çift yıldız** -> pastel yeşil (kalın) */
+.md-typeset strong {
+  color: #81c784;
+  font-style: normal;
+}
+
+/* ***üçlü yıldız*** -> pastel kırmızı (kalın + italik) */
+.md-typeset strong em,
+.md-typeset em strong {
+  color: #e57373 !important;
+  font-style: italic;
+}
